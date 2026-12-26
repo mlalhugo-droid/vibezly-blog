@@ -22,7 +22,8 @@ Ouvrir `index.html` dans un navigateur moderne. Le site est actuellement une pag
 ## Prochaines améliorations
 
 - Vérifier l'URL publique et les éventuelles balises canoniques.
-- Ajouter une description de page pertinente et revoir les sources de l'article.
+- Revoir les sources de l'article et vérifier les données structurées.
+- Contrôler la description de page ajoutée lors de la prochaine mise en ligne.
 - Documenter les prochains articles avant publication.
 
 > Ce dépôt ne contient actuellement pas de licence explicite. Ne pas déduire de sa visibilité publique une autorisation de réutilisation commerciale.
